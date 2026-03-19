@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        int balance = 250;
-        int payment = 1400;
+        int balance = 100;
+        int payment = 1500;
 
         int bonus;
         if (payment > 1000) {
@@ -14,5 +14,5 @@ public class Main {
 
         System.out.println("Бонус: " + bonus + " руб.");
         System.out.println("Итоговый счет: " + totalAccount + " руб.");
-            }
+    }
 }
